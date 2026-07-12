@@ -1,0 +1,20 @@
+{
+  "provider": "apple_pay",
+  "data": {
+    "merchantIdentifier": "merchant.com.shopwave",
+    "displayName": "ShopWave",
+    "merchantCapabilities": [
+      "3DS",
+      "debit",
+      "credit"
+    ],
+    "supportedNetworks": [
+      "visa",
+      "masterCard",
+      "amex",
+      "discover"
+    ],
+    "countryCode": "PK",
+    "currencyCode": "PKR"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "540481103164",
+    "project_id": "shopwave-1c554",
+    "storage_bucket": "shopwave-1c554.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540481103164:android:a8b434bd9b86fba8766a39",
+        "android_client_info": {
+          "package_name": "com.example.shopwave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANj-v4vNoc7Zp8_lJb3pI_YqfEB8HPLXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
